@@ -1,0 +1,1667 @@
+{
+  "summary": {
+    "skill_count": 491,
+    "issue_counts": {
+      "dynamic_power_formula_missing": 1,
+      "persistence_scope_unspecified": 12,
+      "conditional_damage_modifier": 24,
+      "counter_desc_without_structured_effect": 77,
+      "energy_scaling_formula_missing": 1,
+      "status_target_suspicious": 24
+    }
+  },
+  "skills": {
+    "冰锋横扫": [
+      {
+        "code": "dynamic_power_formula_missing",
+        "details": {
+          "effect": {
+            "type": "dynamic_power",
+            "desc": "造成魔伤，本技能威力等于敌方精灵技能总能耗的10倍。",
+            "note": "Runtime calculation needed"
+          }
+        }
+      }
+    ],
+    "冲撞": [
+      {
+        "code": "persistence_scope_unspecified",
+        "details": {
+          "effect": {
+            "type": "energy_cost_permanent",
+            "value": -1
+          }
+        }
+      }
+    ],
+    "见招拆招": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_bonus",
+            "value": 55,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "触底强击": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_bonus",
+            "value": 110,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "突袭": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_multiply",
+            "value": 3,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "偷袭": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_multiply",
+            "value": 3,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "阻断": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "额外打断被应对技能",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "重击": [
+      {
+        "code": "persistence_scope_unspecified",
+        "details": {
+          "effect": {
+            "type": "energy_cost_permanent",
+            "value": 1
+          }
+        }
+      }
+    ],
+    "魔能爆": [
+      {
+        "code": "energy_scaling_formula_missing",
+        "details": {
+          "effect": {
+            "type": "consume_all_energy",
+            "power_per_energy": 21,
+            "note": "Power = 1 + consumed energy × 21"
+          }
+        }
+      }
+    ],
+    "垂死反击": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_bonus",
+            "value": 5,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "气势一击": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_bonus",
+            "value": 180,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "蓄能轰击": [
+      {
+        "code": "persistence_scope_unspecified",
+        "details": {
+          "effect": {
+            "type": "energy_cost_permanent",
+            "value": -2
+          }
+        }
+      }
+    ],
+    "精神扰乱": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对防御",
+            "desc": "改为能耗+3",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "血气": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "本回合受到致命伤害时",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "无畏之心": [
+      {
+        "code": "persistence_scope_unspecified",
+        "details": {
+          "effect": {
+            "type": "energy_cost_permanent",
+            "value": 2
+          }
+        }
+      },
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "减免的伤害变为回复自己生命",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "天旋地转": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_bonus",
+            "value": 30,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "当头棒喝": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_bonus",
+            "value": 100,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "嗜痛": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "期间自己每次受到伤害",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "摇篮曲": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "stun",
+            "layers": 1,
+            "target": "self"
+          }
+        }
+      },
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对防御",
+            "desc": "额外造成打断",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "盛开": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对防御",
+            "desc": "改为威力+60",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "芳香诱引": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "stun",
+            "layers": 1,
+            "target": "self"
+          }
+        }
+      },
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对防御",
+            "desc": "额外造成打断",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "筛管奔流": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_bonus",
+            "value": 75,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "闪燃": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_multiply",
+            "value": 4,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "持续高温": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "下次攻击技能威力翻倍",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "易燃物质": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "burn",
+            "layers": 2,
+            "target": "self"
+          }
+        }
+      }
+    ],
+    "引燃": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "burn",
+            "layers": 10,
+            "target": "self"
+          }
+        }
+      }
+    ],
+    "热身": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_multiply",
+            "value": 4,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "天火": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "burn",
+            "layers": 10,
+            "target": "self"
+          }
+        }
+      },
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对防御",
+            "desc": "改为获得30层",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "火焰护盾": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "burn",
+            "layers": 6,
+            "target": "self"
+          }
+        }
+      },
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "敌方获得6层灼烧",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "炙热波动": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "burn",
+            "layers": 4,
+            "target": "self"
+          }
+        }
+      },
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "本次技能威力和赋予灼烧翻倍",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "烈焰风暴": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "burn",
+            "layers": 6,
+            "target": "self"
+          }
+        }
+      }
+    ],
+    "淬火": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "下次攻击技能威力翻倍",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "焚烧烙印": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "burn",
+            "layers": 5,
+            "target": "self"
+          }
+        }
+      }
+    ],
+    "水炮": [
+      {
+        "code": "persistence_scope_unspecified",
+        "details": {
+          "effect": {
+            "type": "energy_cost_permanent",
+            "value": -1
+          }
+        }
+      }
+    ],
+    "水刃": [
+      {
+        "code": "persistence_scope_unspecified",
+        "details": {
+          "effect": {
+            "type": "energy_cost_permanent",
+            "value": -4
+          }
+        }
+      },
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "本技能能耗永久-4",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "天洪": [
+      {
+        "code": "persistence_scope_unspecified",
+        "details": {
+          "effect": {
+            "type": "energy_cost_permanent",
+            "value": -6
+          }
+        }
+      },
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "本技能能耗永久-6",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "泡沫幻影": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "自己脱离",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "水环": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "自己获得全技能能耗-2",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "盐水浴": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对防御",
+            "desc": "改为技能能耗-3",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "潮汐": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "自己获得1层湿润印记",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "镜像反射": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "本技能变为被应对的技能",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "放晴": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对防御",
+            "desc": "改为永久+100%",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "联动装置": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对防御",
+            "desc": "变为威力永久+30",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "能量守恒": [
+      {
+        "code": "persistence_scope_unspecified",
+        "details": {
+          "effect": {
+            "type": "energy_cost_permanent",
+            "value": -1
+          }
+        }
+      },
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "两侧技能能耗永久-1",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "地刺": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "额外打断被应对技能",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "岩土暴击": [
+      {
+        "code": "persistence_scope_unspecified",
+        "details": {
+          "effect": {
+            "type": "energy_cost_permanent",
+            "value": -1
+          }
+        }
+      }
+    ],
+    "抛石": [
+      {
+        "code": "persistence_scope_unspecified",
+        "details": {
+          "effect": {
+            "type": "energy_cost_permanent",
+            "value": -5
+          }
+        }
+      }
+    ],
+    "流沙": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对防御",
+            "desc": "敌方获得双防-60%",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "泥浆铠甲": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对防御",
+            "desc": "额外使自己的增益翻倍",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "壁垒": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "防御技能冷却-1",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "地陷": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "本次技能威力翻倍",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "淤泥表皮": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "敌方获得连击数-3",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "冰雹": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "额外使敌方获得全技能能耗+3",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "极寒领域": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_bonus",
+            "value": 60,
+            "conditional": true
+          }
+        }
+      },
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "使冻结翻倍",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "瞬间零度": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对防御",
+            "desc": "改为全技能能耗+3",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "冰天雪地": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "被应对技能能耗+3",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "冰墙": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "敌方获得2层冻结",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "滚雪球": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "额外获得2层",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "碎冰冰": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_bonus",
+            "value": 20,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "冰蛋壳": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "敌方获得2层减速印记",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "雪替身": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "回复能量",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "冰点": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对防御",
+            "desc": "额外获得5层",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "吹炎": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "本次技能威力翻倍",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "龙息环爆": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "下次技能无需蓄力",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "龙血": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "下次技能无需蓄力",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "电弧": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_bonus",
+            "value": 40,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "引雷": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_bonus",
+            "value": 20,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "集中": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "自己回合结束返场",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "强制重启": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "回合结束时使敌方精灵返场",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "电磁偏转": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "下回合所选技能使用次数+1",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "毒针": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "poison",
+            "layers": 1,
+            "target": "self"
+          }
+        }
+      }
+    ],
+    "腐蚀酸液": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "poison",
+            "layers": 2,
+            "target": "self"
+          }
+        }
+      }
+    ],
+    "连续毒针": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "poison",
+            "layers": 1,
+            "target": "self"
+          }
+        }
+      }
+    ],
+    "毒囊": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "poison",
+            "layers": 2,
+            "target": "self"
+          }
+        }
+      },
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "改为获得6层",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "毒液渗透": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "poison",
+            "layers": 1,
+            "target": "self"
+          }
+        }
+      }
+    ],
+    "毒孢子": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "poison",
+            "layers": 5,
+            "target": "self"
+          }
+        }
+      }
+    ],
+    "毒雾": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "poison",
+            "layers": 1,
+            "target": "self"
+          }
+        }
+      }
+    ],
+    "剧毒": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "poison",
+            "layers": 3,
+            "target": "self"
+          }
+        }
+      },
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对防御",
+            "desc": "改为获得8层",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "以毒攻毒": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "poison",
+            "layers": 1,
+            "target": "self"
+          }
+        }
+      }
+    ],
+    "鸩毒": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_bonus",
+            "value": 10,
+            "conditional": true
+          }
+        }
+      },
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "poison",
+            "layers": 1,
+            "target": "self"
+          }
+        }
+      },
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "改为本次威力+20",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "腐化": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "poison",
+            "layers": 1,
+            "target": "self"
+          }
+        }
+      }
+    ],
+    "疫病吐息": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "poison",
+            "layers": 1,
+            "target": "self"
+          }
+        }
+      }
+    ],
+    "不可接触": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "poison",
+            "layers": 1,
+            "target": "self"
+          }
+        }
+      }
+    ],
+    "啃咬": [
+      {
+        "code": "persistence_scope_unspecified",
+        "details": {
+          "effect": {
+            "type": "energy_cost_permanent",
+            "value": 1
+          }
+        }
+      }
+    ],
+    "虫击": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_multiply",
+            "value": 2,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "捆缚": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "poison",
+            "layers": 2,
+            "target": "self"
+          }
+        }
+      }
+    ],
+    "掩护": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "下个入场精灵获得减伤",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "翅刃": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "改为偷取印记",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "虫结阵": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "己方队伍获得1次随机奉献",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "散手": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "本技能改为6连击",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "无影脚": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_multiply",
+            "value": 2,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "斩断": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "额外打断被应对技能",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "技巧打击": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_multiply",
+            "value": 10,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "截拳": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "额外造成打断",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "破防": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对防御",
+            "desc": "额外使被应对技能冷却2回合",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "硬门": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "打断被应对技能",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "听桥": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "对敌方造成物理伤害",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "爆冲": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_multiply",
+            "value": 5,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "防御反击": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "自己获得全技能威力+40",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "扇风": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_bonus",
+            "value": 50,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "龙卷风": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "本次技能威力变为1.5倍",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "羽刃": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "回合结束使敌方紧急脱离",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "羽翼庇护": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "自己获得连击数+3",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "超级糖果": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_bonus",
+            "value": 60,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "赤子之心": [
+      {
+        "code": "persistence_scope_unspecified",
+        "details": {
+          "effect": {
+            "type": "energy_cost_permanent",
+            "value": -3
+          }
+        }
+      }
+    ],
+    "破罐破摔": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_bonus",
+            "value": 60,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "捧杀": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "敌方获得1层萌化",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "惊吓盒子": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "使敌方失去6能量",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "恶作剧": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对防御",
+            "desc": "改为敌方失去6能量",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "报复": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "敌方失去3能量",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "撕裂": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "本次攻击吸血100%",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "暗突袭": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "本次技能威力翻倍",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "灾厄": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "改为对敌方造成物伤",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "恶意逃离": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对防御",
+            "desc": "额外使敌方攻击技能能耗+4",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "等价交换": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "自己获得50%吸血",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "牵连": [
+      {
+        "code": "conditional_damage_modifier",
+        "details": {
+          "effect": {
+            "type": "power_bonus",
+            "value": 30,
+            "conditional": true
+          }
+        }
+      }
+    ],
+    "暗箱操作": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对防御",
+            "desc": "改为敌方获得双攻和双防-100%",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "错乱": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "敌方获得3层星陨印记",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "二律背反": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对防御",
+            "desc": "额外使敌方星陨印记层数翻倍",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "冥想": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "敌方获得2层星陨印记",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "极速冷冻": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对防御",
+            "desc": "能耗+4",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "冰荆棘": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对攻击",
+            "desc": "敌方冻结层数翻倍",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "炎爆术": [
+      {
+        "code": "status_target_suspicious",
+        "details": {
+          "effect": {
+            "type": "status_ailment",
+            "ailment": "burn",
+            "layers": 1,
+            "target": "self"
+          }
+        }
+      }
+    ],
+    "冰刺": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "敌方2回合无法换宠",
+            "effects": []
+          }
+        }
+      }
+    ],
+    "水星水": [
+      {
+        "code": "counter_desc_without_structured_effect",
+        "details": {
+          "counter": {
+            "type": "应对状态",
+            "desc": "本次伤害不受自身属性减益和敌方属性增益影响",
+            "effects": []
+          }
+        }
+      }
+    ]
+  }
+}

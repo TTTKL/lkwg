@@ -1,0 +1,299 @@
+{
+  "team": [
+    {
+      "petId": "122",
+      "iv": {
+        "生命": 10,
+        "物攻": 0,
+        "魔攻": 10,
+        "物防": 0,
+        "魔防": 0,
+        "速度": 10
+      },
+      "nature": "胆小",
+      "skills": [
+        {
+          "name": "魔能爆",
+          "level": 0,
+          "category": "魔攻",
+          "energy": "0",
+          "power": "1",
+          "type": "普通",
+          "desc": "造成魔伤，使用时消耗所有能量，消耗越高，伤害越高。",
+          "icon": "Image/Skill/魔攻/魔能爆.png",
+          "src": "le"
+        },
+        {
+          "name": "魔法增效",
+          "level": 1,
+          "category": "状态",
+          "energy": "0",
+          "power": "0",
+          "type": "普通",
+          "desc": "自己获得魔攻+70%。",
+          "icon": "Image/Skill/状态/魔法增效.png",
+          "src": "lv"
+        },
+        {
+          "name": "彗星",
+          "level": 36,
+          "category": "魔攻",
+          "energy": "0",
+          "power": "240",
+          "type": "普通",
+          "desc": "造成魔伤，每失去5%生命，本次技能威力-10，使用后消耗全部生命。",
+          "icon": "Image/Skill/魔攻/彗星.png",
+          "src": "lv"
+        },
+        {
+          "name": "防御",
+          "level": 1,
+          "category": "防御",
+          "energy": "1",
+          "power": "0",
+          "type": "普通",
+          "desc": "减伤70%，应对攻击。",
+          "icon": "Image/Skill/防御/防御.png",
+          "src": "lv"
+        }
+      ],
+      "bloodline": "机械"
+    },
+    {
+      "petId": "337",
+      "iv": {
+        "生命": 10,
+        "物攻": 0,
+        "魔攻": 10,
+        "物防": 0,
+        "魔防": 0,
+        "速度": 10
+      },
+      "nature": "胆小",
+      "skills": [
+        {
+          "name": "坍缩",
+          "level": 13,
+          "category": "魔攻",
+          "energy": "3",
+          "power": "85",
+          "type": "幻",
+          "desc": "造成魔伤，若击败敌方，自己获得魔攻+70%。",
+          "icon": "Image/Skill/魔攻/坍缩.png",
+          "src": "lv"
+        },
+        {
+          "name": "恐吓",
+          "level": 35,
+          "category": "魔攻",
+          "energy": "2",
+          "power": "80",
+          "type": "幽灵",
+          "desc": "对敌方精灵造成魔法伤害。",
+          "icon": "Image/Skill/魔攻/恐吓.png",
+          "src": "lv"
+        },
+        {
+          "name": "恶作剧",
+          "level": 49,
+          "category": "状态",
+          "energy": "1",
+          "power": "0",
+          "type": "幽灵",
+          "desc": "敌方失去3能量，应对防御：改为敌方失去6能量。",
+          "icon": "Image/Skill/状态/恶作剧.png",
+          "src": "lv"
+        },
+        {
+          "name": "防御",
+          "level": 1,
+          "category": "防御",
+          "energy": "1",
+          "power": "0",
+          "type": "普通",
+          "desc": "减伤70%，应对攻击。",
+          "icon": "Image/Skill/防御/防御.png",
+          "src": "lv"
+        }
+      ],
+      "bloodline": "幻"
+    },
+    {
+      "petId": "295",
+      "iv": {
+        "生命": 10,
+        "物攻": 10,
+        "魔攻": 0,
+        "物防": 0,
+        "魔防": 0,
+        "速度": 10
+      },
+      "nature": "固执",
+      "skills": [
+        {
+          "name": "力量增效",
+          "level": 1,
+          "category": "状态",
+          "energy": "1",
+          "power": "0",
+          "type": "普通",
+          "desc": "自己获得物攻+100%。",
+          "icon": "Image/Skill/状态/力量增效.png",
+          "src": "lv"
+        },
+        {
+          "name": "先发制人",
+          "level": 13,
+          "category": "物攻",
+          "energy": "2",
+          "power": "55",
+          "type": "普通",
+          "desc": "造成物理伤害，先手+1。",
+          "icon": "Image/Skill/物攻/先发制人.png",
+          "src": "lv"
+        },
+        {
+          "name": "防御",
+          "level": 1,
+          "category": "防御",
+          "energy": "1",
+          "power": "0",
+          "type": "普通",
+          "desc": "减伤70%，应对攻击。",
+          "icon": "Image/Skill/防御/防御.png",
+          "src": "lv"
+        },
+        {
+          "name": "彼岸之手",
+          "level": 35,
+          "category": "物攻",
+          "energy": "10",
+          "power": "150",
+          "type": "恶",
+          "desc": "造成物伤，自己每失去10%生命，本技能能耗-1。",
+          "icon": "Image/Skill/物攻/彼岸之手.png",
+          "src": "lv"
+        }
+      ],
+      "bloodline": "恶"
+    },
+    {
+      "petId": "331",
+      "iv": {
+        "生命": 10,
+        "物攻": 0,
+        "魔攻": 10,
+        "物防": 0,
+        "魔防": 0,
+        "速度": 10
+      },
+      "nature": "胆小",
+      "skills": [
+        {
+          "name": "星轨裂变",
+          "level": 1,
+          "category": "状态",
+          "energy": "1",
+          "power": "0",
+          "type": "幻",
+          "desc": "敌方获得2层星陨印记。",
+          "icon": "Image/Skill/状态/星轨裂变.png",
+          "src": "lv"
+        },
+        {
+          "name": "针状物",
+          "level": 8,
+          "category": "魔攻",
+          "energy": "3",
+          "power": "30",
+          "type": "幻",
+          "desc": "造成魔伤，3连击。",
+          "icon": "Image/Skill/魔攻/针状物.png",
+          "src": "lv"
+        },
+        {
+          "name": "超导",
+          "level": 1,
+          "category": "魔攻",
+          "energy": "3",
+          "power": "95",
+          "type": "电",
+          "desc": "造成魔伤，迸发：本技能能耗-1。",
+          "icon": "Image/Skill/魔攻/超导.png",
+          "src": "lv"
+        },
+        {
+          "name": "电磁偏转",
+          "level": 4,
+          "category": "防御",
+          "energy": "3",
+          "power": "0",
+          "type": "电",
+          "desc": "减伤70%，应对攻击：下回合所选技能使用次数+1。",
+          "icon": "Image/Skill/防御/电磁偏转.png",
+          "src": "lv"
+        }
+      ],
+      "bloodline": "草"
+    },
+    {
+      "petId": "007",
+      "iv": {
+        "生命": 10,
+        "物攻": 10,
+        "魔攻": 0,
+        "物防": 0,
+        "魔防": 0,
+        "速度": 10
+      },
+      "nature": "固执",
+      "skills": [
+        {
+          "name": "力量增效",
+          "level": 6,
+          "category": "状态",
+          "energy": "1",
+          "power": "0",
+          "type": "普通",
+          "desc": "自己获得物攻+100%。",
+          "icon": "Image/Skill/状态/力量增效.png",
+          "src": "lv"
+        },
+        {
+          "name": "吹火",
+          "level": 12,
+          "category": "物攻",
+          "energy": "1",
+          "power": "50",
+          "type": "火",
+          "desc": "造成物伤，每次使用后，本技能威力永久+20。",
+          "icon": "Image/Skill/物攻/吹火.png",
+          "src": "lv"
+        },
+        {
+          "name": "火云车",
+          "level": 30,
+          "category": "物攻",
+          "energy": "5",
+          "power": "140",
+          "type": "火",
+          "desc": "对敌方精灵造成物理伤害。",
+          "icon": "Image/Skill/物攻/火云车.png",
+          "src": "lv"
+        },
+        {
+          "name": "跺地",
+          "level": 0,
+          "category": "物攻",
+          "energy": "2",
+          "power": "80",
+          "type": "土",
+          "desc": "对敌方精灵造成物理伤害。",
+          "icon": "Image/Skill/物攻/跺地.png",
+          "src": "bl"
+        }
+      ],
+      "bloodline": "土"
+    }
+  ]
+}

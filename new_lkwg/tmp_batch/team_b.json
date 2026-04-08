@@ -1,0 +1,122 @@
+{
+  "team": [
+    {
+      "petId": "007",
+      "iv": {
+        "生命": 10,
+        "物攻": 10,
+        "魔攻": 0,
+        "物防": 0,
+        "魔防": 0,
+        "速度": 10
+      },
+      "nature": "固执",
+      "skills": [
+        {
+          "name": "火云车",
+          "level": 30,
+          "category": "物攻",
+          "energy": "5",
+          "power": "140",
+          "type": "火",
+          "desc": "对敌方精灵造成物理伤害。",
+          "icon": "Image/Skill/物攻/火云车.png",
+          "src": "lv"
+        },
+        {
+          "name": "力量增效",
+          "level": 6,
+          "category": "状态",
+          "energy": "1",
+          "power": "0",
+          "type": "普通",
+          "desc": "自己获得物攻+100%。",
+          "icon": "Image/Skill/状态/力量增效.png",
+          "src": "lv"
+        },
+        {
+          "name": "乘风",
+          "level": 0,
+          "category": "状态",
+          "energy": "2",
+          "power": "0",
+          "type": "翼",
+          "desc": "自己获得速度+120。",
+          "icon": "Image/Skill/状态/乘风.png",
+          "src": "le"
+        },
+        {
+          "name": "吹火",
+          "level": 12,
+          "category": "物攻",
+          "energy": "1",
+          "power": "50",
+          "type": "火",
+          "desc": "造成物伤，每次使用后，本技能威力永久+20。",
+          "icon": "Image/Skill/物攻/吹火.png",
+          "src": "lv"
+        }
+      ],
+      "bloodline": "火"
+    },
+    {
+      "petId": "043",
+      "iv": {
+        "生命": 10,
+        "物攻": 0,
+        "魔攻": 0,
+        "物防": 0,
+        "魔防": 0,
+        "速度": 0
+      },
+      "nature": "保守",
+      "skills": [
+        {
+          "name": "叶绿光束",
+          "level": 28,
+          "category": "魔攻",
+          "energy": "4",
+          "power": "120",
+          "type": "草",
+          "desc": "对敌方精灵造成魔法伤害。",
+          "icon": "Image/Skill/魔攻/叶绿光束.png",
+          "src": "lv"
+        },
+        {
+          "name": "纤维化",
+          "level": 17,
+          "category": "防御",
+          "energy": "2",
+          "power": "0",
+          "type": "草",
+          "desc": "减伤80%，应对攻击：自己获得物防+70%。",
+          "icon": "Image/Skill/防御/纤维化.png",
+          "src": "lv"
+        },
+        {
+          "name": "芳香诱引",
+          "level": 49,
+          "category": "状态",
+          "energy": "1",
+          "power": "0",
+          "type": "草",
+          "desc": "自己获得连击数+3，应对防御：额外造成打断，且敌方下回合获得眩晕。",
+          "icon": "Image/Skill/状态/芳香诱引.png",
+          "src": "lv"
+        },
+        {
+          "name": "花炮",
+          "level": 39,
+          "category": "状态",
+          "energy": "2",
+          "power": "0",
+          "type": "草",
+          "desc": "2连击，每次连击自己获得魔攻+60%。",
+          "icon": "Image/Skill/状态/花炮.png",
+          "src": "lv"
+        }
+      ],
+      "bloodline": "草"
+    }
+  ]
+}

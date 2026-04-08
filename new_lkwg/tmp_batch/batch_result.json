@@ -1,0 +1,180 @@
+{
+  "team_a": {
+    "policy": "heuristic",
+    "pets": [
+      {
+        "slot_index": 0,
+        "pet_name": "黑猫密探",
+        "appearances": 3,
+        "kills": 5,
+        "survivals": 3,
+        "appearance_rate": 1.0,
+        "survival_rate": 1.0,
+        "kills_per_battle": 1.6666666666666667
+      },
+      {
+        "slot_index": 1,
+        "pet_name": "落陨星兔",
+        "appearances": 0,
+        "kills": 0,
+        "survivals": 3,
+        "appearance_rate": 0.0,
+        "survival_rate": 1.0,
+        "kills_per_battle": 0.0
+      },
+      {
+        "slot_index": 2,
+        "pet_name": "龙息帕尔",
+        "appearances": 0,
+        "kills": 0,
+        "survivals": 3,
+        "appearance_rate": 0.0,
+        "survival_rate": 1.0,
+        "kills_per_battle": 0.0
+      },
+      {
+        "slot_index": 3,
+        "pet_name": "小皮球",
+        "appearances": 0,
+        "kills": 0,
+        "survivals": 3,
+        "appearance_rate": 0.0,
+        "survival_rate": 1.0,
+        "kills_per_battle": 0.0
+      },
+      {
+        "slot_index": 4,
+        "pet_name": "烈火战神",
+        "appearances": 0,
+        "kills": 0,
+        "survivals": 3,
+        "appearance_rate": 0.0,
+        "survival_rate": 1.0,
+        "kills_per_battle": 0.0
+      }
+    ],
+    "source": "E:\\ai_app\\lkwg\\new_lkwg\\tmp_batch\\team_a.json"
+  },
+  "team_b": {
+    "policy": "random",
+    "pets": [
+      {
+        "slot_index": 0,
+        "pet_name": "烈火战神",
+        "appearances": 5,
+        "kills": 0,
+        "survivals": 1,
+        "appearance_rate": 1.6666666666666667,
+        "survival_rate": 0.3333333333333333,
+        "kills_per_battle": 0.0
+      },
+      {
+        "slot_index": 1,
+        "pet_name": "奇丽果",
+        "appearances": 3,
+        "kills": 0,
+        "survivals": 0,
+        "appearance_rate": 1.0,
+        "survival_rate": 0.0,
+        "kills_per_battle": 0.0
+      }
+    ],
+    "source": "E:\\ai_app\\lkwg\\new_lkwg\\tmp_batch\\team_b.json"
+  },
+  "config": {
+    "num_battles": 3,
+    "seed": 99,
+    "max_turns": 6,
+    "workers": 1,
+    "execution_mode": "serial",
+    "parallel_entrypoint": "_run_batch_parallel"
+  },
+  "summary": {
+    "team_a_win_rate": 1.0,
+    "team_b_win_rate": 0.0,
+    "draw_rate": 0.0,
+    "average_turns": 6.0,
+    "team_a_wins": 3,
+    "team_b_wins": 0,
+    "draws": 0
+  },
+  "skill_usage": {
+    "team_a": [
+      {
+        "skill_name": "彗星",
+        "count": 18,
+        "usage_rate": 1.0
+      }
+    ],
+    "team_b": [
+      {
+        "skill_name": "火云车",
+        "count": 3,
+        "usage_rate": 0.25
+      },
+      {
+        "skill_name": "乘风",
+        "count": 2,
+        "usage_rate": 0.16666666666666666
+      },
+      {
+        "skill_name": "叶绿光束",
+        "count": 2,
+        "usage_rate": 0.16666666666666666
+      },
+      {
+        "skill_name": "吹火",
+        "count": 2,
+        "usage_rate": 0.16666666666666666
+      },
+      {
+        "skill_name": "纤维化",
+        "count": 2,
+        "usage_rate": 0.16666666666666666
+      },
+      {
+        "skill_name": "花炮",
+        "count": 1,
+        "usage_rate": 0.08333333333333333
+      }
+    ],
+    "overall": [
+      {
+        "skill_name": "彗星",
+        "count": 18,
+        "usage_rate": 0.6
+      },
+      {
+        "skill_name": "火云车",
+        "count": 3,
+        "usage_rate": 0.1
+      },
+      {
+        "skill_name": "乘风",
+        "count": 2,
+        "usage_rate": 0.06666666666666667
+      },
+      {
+        "skill_name": "叶绿光束",
+        "count": 2,
+        "usage_rate": 0.06666666666666667
+      },
+      {
+        "skill_name": "吹火",
+        "count": 2,
+        "usage_rate": 0.06666666666666667
+      },
+      {
+        "skill_name": "纤维化",
+        "count": 2,
+        "usage_rate": 0.06666666666666667
+      },
+      {
+        "skill_name": "花炮",
+        "count": 1,
+        "usage_rate": 0.03333333333333333
+      }
+    ]
+  },
+  "output_path": "E:\\ai_app\\lkwg\\new_lkwg\\tmp_batch\\batch_result.json"
+}
