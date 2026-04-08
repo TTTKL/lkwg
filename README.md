@@ -50,6 +50,8 @@
 - `docs/`
   - 文档目录
   - `battle_schema.md`：战斗规则统一 schema 说明
+  - `battle_mechanics_reference.md`：对战机制整理与不确定项清单
+  - `battle_engine_gap_plan.md`：战斗引擎机制差距清单与分阶段迭代计划
 - `tests/`
   - 引擎相关测试
   - 当前包含单局模拟、启发式策略、批量模拟的 smoke tests

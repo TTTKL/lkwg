@@ -1,0 +1,4 @@
+.conda/
+new_lkwg/
+__pycache__/
+*.pyc
